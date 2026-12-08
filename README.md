@@ -26,4 +26,4 @@
 Get the latest version of the application and start diagnosing your system crashes immediately.
 
 👉 **[Download from Releases](../../releases)**
-                                                                             
+                                                                              
